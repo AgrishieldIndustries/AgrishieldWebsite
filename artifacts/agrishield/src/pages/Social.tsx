@@ -4,42 +4,237 @@ import { Play, X, Heart, Share2, MessageCircle, Youtube, Instagram, Users, Eye, 
 
 /* ─── DATA ────────────────────────────────────────────────────── */
 
+/* Every public upload on https://www.youtube.com/@agrishield_2020
+   Long videos first, then Shorts. Newest first inside each group.
+   Titles, dates, and view counts match the channel as of 30 Nov 2026. */
 const VIDEOS = [
   {
     id: "v1",
-    ytId: "F9TMoiDZO74",
-    thumb: "https://img.youtube.com/vi/F9TMoiDZO74/mqdefault.jpg",
-    title: "AGRISHIELD : SLRPL दर्जेदार उत्पादने | TV Ad on Saam TV (2024)",
-    caption: "Official television ad broadcast showcasing Agrishield premium range",
-    views: "3.2L",
-    date: "Recent",
+    ytId: "JtOIKFYnf04",
+    url: "https://www.youtube.com/watch?v=JtOIKFYnf04",
+    thumb: "https://i.ytimg.com/vi/JtOIKFYnf04/hqdefault.jpg",
+    title: "Introducing AGRISHIELD® SPREADSIL",
+    caption: "Silicone spreader and sticker for spray coverage at a low dose",
+    views: "1",
+    date: "30 Nov 2026",
+    duration: "0:11",
+    short: false,
   },
   {
     id: "v2",
-    ytId: "cO3DETnnaS8",
-    thumb: "https://img.youtube.com/vi/cO3DETnnaS8/mqdefault.jpg",
-    title: "AGRISHIELD CALTAR PLUS™ (पॅक्लोब्युट्राझोल २३ % एससी) हे आंबा झाडाला कधी आणि कसे वापरायचे माहीती",
-    caption: "Step-by-step application guide for mango flowering and yield optimization",
-    views: "98K",
-    date: "Recent",
+    ytId: "gsg-1hKneII",
+    url: "https://www.youtube.com/watch?v=gsg-1hKneII",
+    thumb: "https://i.ytimg.com/vi/gsg-1hKneII/hqdefault.jpg",
+    title: "Superior Dispersibility & Solubility of AGRISHIELD FULVIGROWTH in water",
+    caption: "Fulvigrowth fulvic acid powder dissolving in water",
+    views: "28",
+    date: "27 Mar 2026",
+    duration: "0:25",
+    short: false,
   },
   {
     id: "v3",
-    ytId: "MSn-fOccThI",
-    thumb: "https://img.youtube.com/vi/MSn-fOccThI/mqdefault.jpg",
-    title: "AGRISHIELD CALTAR PLUS 🥭",
-    caption: "Caltar Plus paclobutrazol performance in direct field assessment",
-    views: "2.1L",
-    date: "Recent",
+    ytId: "HHeGDt3W5hI",
+    url: "https://www.youtube.com/watch?v=HHeGDt3W5hI",
+    thumb: "https://i.ytimg.com/vi/HHeGDt3W5hI/hqdefault.jpg",
+    title: "Superior Dispersibility & Solubility of AGRISHIELD HUMIGROWTH in water",
+    caption: "Humigrowth humic acid powder dissolving in water",
+    views: "26",
+    date: "27 Mar 2026",
+    duration: "0:29",
+    short: false,
   },
   {
     id: "v4",
+    ytId: "RBEfXOU_QLk",
+    url: "https://www.youtube.com/watch?v=RBEfXOU_QLk",
+    thumb: "https://i.ytimg.com/vi/RBEfXOU_QLk/hqdefault.jpg",
+    title: "ॲग्रीशील्ड स्प्रेडसिल रिझल्ट्स",
+    caption: "Spreadsil results from the field",
+    views: "22",
+    date: "24 Mar 2026",
+    duration: "0:51",
+    short: false,
+  },
+  {
+    id: "v5",
+    ytId: "CgWib8KkOY4",
+    url: "https://www.youtube.com/watch?v=CgWib8KkOY4",
+    thumb: "https://i.ytimg.com/vi/CgWib8KkOY4/hqdefault.jpg",
+    title: "SLRPL दर्जेदार उत्पादने !! REVIEW! #4",
+    caption: "Farmer review of the SLRPL product range",
+    views: "52",
+    date: "2 Feb 2025",
+    duration: "0:36",
+    short: false,
+  },
+  {
+    id: "v6",
+    ytId: "sqjWLJm9tS0",
+    url: "https://www.youtube.com/watch?v=sqjWLJm9tS0",
+    thumb: "https://i.ytimg.com/vi/sqjWLJm9tS0/hqdefault.jpg",
+    title: "SLRPL दर्जेदार उत्पादने | TV Ad on Saam TV (2021)",
+    caption: "2021 Saam TV advertisement for the SLRPL range",
+    views: "42",
+    date: "26 Sep 2024",
+    duration: "0:12",
+    short: false,
+  },
+  {
+    id: "v7",
+    ytId: "NBPf55nn9pM",
+    url: "https://www.youtube.com/watch?v=NBPf55nn9pM",
+    thumb: "https://i.ytimg.com/vi/NBPf55nn9pM/hqdefault.jpg",
+    title: "AGRISHIELD CALTAR PLUS For Mango trees",
+    caption: "Caltar Plus application on mango trees",
+    views: "56",
+    date: "3 Sep 2024",
+    duration: "6:47",
+    short: false,
+  },
+  {
+    id: "v8",
+    ytId: "F9TMoiDZO74",
+    url: "https://www.youtube.com/watch?v=F9TMoiDZO74",
+    thumb: "https://i.ytimg.com/vi/F9TMoiDZO74/hqdefault.jpg",
+    title: "AGRISHIELD : SLRPL दर्जेदार उत्पादने | TV Ad on Saam TV (2024)",
+    caption: "Official television ad broadcast showcasing Agrishield premium range",
+    views: "126",
+    date: "1 Sep 2024",
+    duration: "0:31",
+    short: false,
+  },
+  {
+    id: "v9",
+    ytId: "cO3DETnnaS8",
+    url: "https://www.youtube.com/watch?v=cO3DETnnaS8",
+    thumb: "https://i.ytimg.com/vi/cO3DETnnaS8/hqdefault.jpg",
+    title: "AGRISHIELD CALTAR PLUS™ (पॅक्लोब्युट्राझोल २३ % एससी) हे आंबा झाडाला कधी आणि कसे वापरायचे माहीती",
+    caption: "Step-by-step application guide for mango flowering and yield optimization",
+    views: "173",
+    date: "28 May 2024",
+    duration: "2:53",
+    short: false,
+  },
+  {
+    id: "v10",
     ytId: "7MMaeAn54RY",
-    thumb: "https://img.youtube.com/vi/7MMaeAn54RY/mqdefault.jpg",
+    url: "https://www.youtube.com/watch?v=7MMaeAn54RY",
+    thumb: "https://i.ytimg.com/vi/7MMaeAn54RY/hqdefault.jpg",
     title: "AGRISHIELD CALTAR PLUS RESULTS",
     caption: "Visible results of paclobutrazol application on mango crops",
-    views: "64K",
-    date: "Recent",
+    views: "78",
+    date: "23 Feb 2024",
+    duration: "3:24",
+    short: false,
+  },
+  {
+    id: "v11",
+    ytId: "pc6YmIrMDjU",
+    url: "https://www.youtube.com/watch?v=pc6YmIrMDjU",
+    thumb: "https://i.ytimg.com/vi/pc6YmIrMDjU/hqdefault.jpg",
+    title: "AGRISHIELD ADVERTISEMENT",
+    caption: "Agrishield brand advertisement",
+    views: "88",
+    date: "15 Feb 2024",
+    duration: "0:12",
+    short: false,
+  },
+  {
+    id: "v12",
+    ytId: "17-KEtQiRwE",
+    url: "https://www.youtube.com/watch?v=17-KEtQiRwE",
+    thumb: "https://i.ytimg.com/vi/17-KEtQiRwE/hqdefault.jpg",
+    title: "AGRISHIELD SUPER POWER PLUS",
+    caption: "Super Power Plus product film",
+    views: "81",
+    date: "11 Feb 2024",
+    duration: "2:46",
+    short: false,
+  },
+  {
+    id: "v13",
+    ytId: "MSn-fOccThI",
+    url: "https://www.youtube.com/watch?v=MSn-fOccThI",
+    thumb: "https://i.ytimg.com/vi/MSn-fOccThI/hqdefault.jpg",
+    title: "AGRISHIELD CALTAR PLUS",
+    caption: "Caltar Plus paclobutrazol performance in direct field assessment",
+    views: "80",
+    date: "11 Feb 2024",
+    duration: "8:41",
+    short: false,
+  },
+  {
+    id: "s1",
+    ytId: "SeJdJPqU2Rk",
+    url: "https://www.youtube.com/shorts/SeJdJPqU2Rk",
+    thumb: "https://i.ytimg.com/vi/SeJdJPqU2Rk/hqdefault.jpg",
+    title: "SLRPLचे दर्जेदार उत्पादने !! रत्नाईचे शेत | REVIEW #3",
+    caption: "Field review at Ratnai's mango orchard",
+    views: "435",
+    date: "4 Feb 2025",
+    duration: "",
+    short: true,
+  },
+  {
+    id: "s2",
+    ytId: "Qv2r_NHHdyg",
+    url: "https://www.youtube.com/shorts/Qv2r_NHHdyg",
+    thumb: "https://i.ytimg.com/vi/Qv2r_NHHdyg/hqdefault.jpg",
+    title: "SLRPL चे उत्पादने !! REVIEW! #2",
+    caption: "Farmer review of SLRPL products",
+    views: "83",
+    date: "2 Feb 2025",
+    duration: "",
+    short: true,
+  },
+  {
+    id: "s3",
+    ytId: "5RzKrKkKpoQ",
+    url: "https://www.youtube.com/shorts/5RzKrKkKpoQ",
+    thumb: "https://i.ytimg.com/vi/5RzKrKkKpoQ/hqdefault.jpg",
+    title: "SLRPL चे दर्जेदार उत्पादने | Product REVIEW #1",
+    caption: "First product review of the SLRPL range",
+    views: "603",
+    date: "2 Feb 2025",
+    duration: "",
+    short: true,
+  },
+  {
+    id: "s4",
+    ytId: "2mOA7qwZYRI",
+    url: "https://www.youtube.com/shorts/2mOA7qwZYRI",
+    thumb: "https://i.ytimg.com/vi/2mOA7qwZYRI/hqdefault.jpg",
+    title: "Solubility in Water of AGRISHIELD CALTAR PLUS (Paclobutrazole 23% SC)",
+    caption: "Caltar Plus 23% SC mixing in water",
+    views: "368",
+    date: "6 Sep 2024",
+    duration: "",
+    short: true,
+  },
+  {
+    id: "s5",
+    ytId: "M801oePalAw",
+    url: "https://www.youtube.com/shorts/M801oePalAw",
+    thumb: "https://i.ytimg.com/vi/M801oePalAw/hqdefault.jpg",
+    title: "AGRISHIELD Social | Instagram",
+    caption: "Agrishield on Instagram",
+    views: "90",
+    date: "15 Feb 2024",
+    duration: "",
+    short: true,
+  },
+  {
+    id: "s6",
+    ytId: "IhjKHULvGoM",
+    url: "https://www.youtube.com/shorts/IhjKHULvGoM",
+    thumb: "https://i.ytimg.com/vi/IhjKHULvGoM/hqdefault.jpg",
+    title: "AGRISHIELD Dubai Trip | SLRPL",
+    caption: "Agrishield team visit to Dubai",
+    views: "84",
+    date: "2 Dec 2023",
+    duration: "",
+    short: true,
   },
 ];
 
@@ -198,33 +393,60 @@ function AnimatedCounter({ target, suffix }: { target: number; suffix: string })
 }
 
 /* ─── VIDEO CARD ─────────────────────────────────────────────── */
-function VideoCard({ video, onClick }: { video: typeof VIDEOS[0]; onClick: () => void }) {
+function VideoCard({
+  video,
+  onClick,
+  portrait = false,
+}: {
+  video: (typeof VIDEOS)[0];
+  onClick: () => void;
+  portrait?: boolean;
+}) {
+  const viewLabel = video.views === "1" ? "1 view" : `${video.views} views`;
   return (
     <motion.div
       whileHover={{ y: -4 }}
       onClick={onClick}
       className="group cursor-pointer rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl transition-shadow duration-300"
     >
-      <div className="relative aspect-video overflow-hidden">
+      <div className={`relative overflow-hidden ${portrait ? "aspect-[9/16]" : "aspect-video"}`}>
         <img
           src={video.thumb}
           alt={video.title}
+          loading="lazy"
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
         <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
+        <a
+          href={video.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => e.stopPropagation()}
+          aria-label={`Open ${video.title} on YouTube`}
+          className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-black/60 hover:bg-black/80 text-white flex items-center justify-center"
+        >
+          <ExternalLink className="w-3.5 h-3.5" />
+        </a>
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="w-14 h-14 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
             <Play className="w-5 h-5 text-gray-900 fill-gray-900 ml-0.5" />
           </div>
         </div>
-        <div className="absolute bottom-3 right-3 bg-black/70 text-white text-[11px] font-medium px-2 py-0.5 rounded-md">
-          {video.views} views
+        <div className="absolute bottom-3 left-3 bg-black/70 text-white text-[11px] font-medium px-2 py-0.5 rounded-md">
+          {video.short ? "Short" : video.duration}
         </div>
+        {!portrait && (
+          <div className="absolute bottom-3 right-3 bg-black/70 text-white text-[11px] font-medium px-2 py-0.5 rounded-md">
+            {viewLabel}
+          </div>
+        )}
       </div>
-      <div className="p-4">
-        <h3 className="text-[15px] font-bold text-gray-900 leading-snug mb-1 line-clamp-2">{video.title}</h3>
-        <p className="text-[13px] text-gray-500">{video.caption}</p>
-        <p className="text-[12px] text-gray-400 mt-2">{video.date}</p>
+      <div className={portrait ? "p-3" : "p-4"}>
+        <h3 className={`${portrait ? "text-[13px]" : "text-[15px]"} font-bold text-gray-900 leading-snug mb-1 line-clamp-2`}>{video.title}</h3>
+        {!portrait && <p className="text-[13px] text-gray-500 line-clamp-2">{video.caption}</p>}
+        <p className="text-[12px] text-gray-400 mt-2">
+          {portrait ? `${video.date} · ${viewLabel}` : video.date}
+        </p>
       </div>
     </motion.div>
   );
@@ -288,12 +510,20 @@ function VideoModal({ video, onClose }: { video: typeof VIDEOS[0] | null; onClos
               className="w-full h-full"
             />
           </div>
-          <div className="p-5 flex items-start justify-between">
+          <div className="p-5 flex items-start justify-between gap-4">
             <div>
               <h3 className="font-bold text-gray-900 text-[16px] leading-snug">{video.title}</h3>
               <p className="text-gray-500 text-[13px] mt-1">{video.caption} · {video.date}</p>
+              <a
+                href={video.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#E53935] mt-3 hover:underline"
+              >
+                Watch on YouTube <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
-            <button onClick={onClose} className="p-2 rounded-full hover:bg-gray-100 transition-colors ml-4 shrink-0">
+            <button onClick={onClose} className="p-2 rounded-full hover:bg-gray-100 transition-colors shrink-0">
               <X className="w-5 h-5 text-gray-600" />
             </button>
           </div>
@@ -422,28 +652,37 @@ export default function Social() {
           viewport={{ once: true, margin: "-60px" }}
           variants={fadeUp}
         >
-          <div className="flex items-center justify-between mb-10">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-10">
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <Youtube className="w-5 h-5 text-[#E53935]" />
                 <span className="text-[13px] font-semibold text-[#E53935] uppercase tracking-widest">YouTube</span>
               </div>
-              <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">Featured field videos</h2>
-              <p className="text-gray-500 mt-2">Real demonstrations. Real results.</p>
+              <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">Every video on the channel</h2>
+              <p className="text-gray-500 mt-2">All {VIDEOS.length} public uploads from @agrishield_2020. Long videos first, then Shorts.</p>
             </div>
             <a
-              href="https://www.youtube.com/@agrishield_2020/featured"
+              href="https://www.youtube.com/@agrishield_2020"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:flex items-center gap-1.5 text-[14px] font-semibold text-gray-900 hover:underline"
+              className="flex items-center gap-1.5 text-[14px] font-semibold text-gray-900 hover:underline shrink-0"
             >
-              View all <ExternalLink className="w-3.5 h-3.5" />
+              Open channel <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {VIDEOS.map((v) => (
+            {VIDEOS.filter((v) => !v.short).map((v) => (
               <VideoCard key={v.id} video={v} onClick={() => setActiveVideo(v)} />
             ))}
+          </div>
+          <div className="mt-14">
+            <h3 className="text-xl md:text-2xl font-extrabold text-gray-900 tracking-tight">Shorts</h3>
+            <p className="text-gray-500 mt-1 mb-6">Short clips from the same channel.</p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+              {VIDEOS.filter((v) => v.short).map((v) => (
+                <VideoCard key={v.id} video={v} portrait onClick={() => setActiveVideo(v)} />
+              ))}
+            </div>
           </div>
         </motion.div>
       </section>

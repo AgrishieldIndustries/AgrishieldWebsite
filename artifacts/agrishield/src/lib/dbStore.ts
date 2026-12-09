@@ -1,4 +1,4 @@
-import { ALL_PRODUCTS } from "../pages/Products";
+import { ALL_PRODUCTS } from "../data/products";
 
 export interface Product {
   id: number;

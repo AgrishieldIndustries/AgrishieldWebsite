@@ -657,7 +657,7 @@ export const ALL_PRODUCTS = [
   {
     id: 44,
     name: "AGRISHIELD® SPREADSIL",
-    type: "Superior TriSiloxane Ethoxylate Adjuvant",
+    type: "Superior Silicone Base Adjuvant",
     category: "Adjuvant",
     sizes: "50 ml · 100 ml · 250 ml · 500 ml · 1 L · 5 L",
     price: "₹175 - ₹8,500",

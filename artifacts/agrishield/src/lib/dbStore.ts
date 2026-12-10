@@ -229,15 +229,18 @@ export const getProducts = (): Product[] => {
   const stored: Product[] = JSON.parse(localStorage.getItem("agrishield_db_products") || "[]");
   const storedIds = new Set(stored.map(p => p.id));
   const missing = ALL_PRODUCTS.filter(p => !storedIds.has(p.id)).map(enrichProductMetadata);
+  let changed = false;
   const updated = stored.map(p => {
     const fresh = ALL_PRODUCTS.find(ap => ap.id === p.id);
-    if (fresh && fresh.img && fresh.img !== p.img && !p.img.startsWith("data:")) {
-      return { ...p, img: fresh.img };
-    }
-    return p;
+    if (!fresh) return p;
+    const nextImg = fresh.img && fresh.img !== p.img && !p.img.startsWith("data:") ? fresh.img : p.img;
+    const packingsChanged = JSON.stringify(p.packings) !== JSON.stringify(fresh.packings);
+    if (nextImg === p.img && p.price === fresh.price && !packingsChanged) return p;
+    changed = true;
+    return { ...p, img: nextImg, price: fresh.price, packings: fresh.packings };
   });
   const merged = missing.length > 0 ? [...updated, ...missing] : updated;
-  if (missing.length > 0) {
+  if (missing.length > 0 || changed) {
     localStorage.setItem("agrishield_db_products", JSON.stringify(merged));
   }
   return merged;

@@ -6,11 +6,11 @@ export const ALL_PRODUCTS = [
     type: "Organic Soil Conditioner Powder 98%",
     category: "Biostimulant",
     sizes: "500 g",
-    price: "₹580",
+    price: "On Request",
     rating: 4.88,
     badge: true,
     img: "/product-photos/humigrowth.jpeg",
-    packings: [{ size: "500 gms", price: "₹580" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 2,
@@ -18,11 +18,11 @@ export const ALL_PRODUCTS = [
     type: "Fulvic Acid 80% Powder",
     category: "Biostimulant",
     sizes: "500 g",
-    price: "₹780",
+    price: "On Request",
     rating: 4.85,
     badge: false,
     img: "/product-photos/fulvigrowth.jpeg",
-    packings: [{ size: "500 gms", price: "₹780" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 3,
@@ -30,11 +30,11 @@ export const ALL_PRODUCTS = [
     type: "Silicone Powder 80%",
     category: "Biostimulant",
     sizes: "500 g",
-    price: "₹580",
+    price: "On Request",
     rating: 4.79,
     badge: false,
     img: "/product-photos/silgrowth.jpeg",
-    packings: [{ size: "500 gms", price: "₹580" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 4,
@@ -42,11 +42,11 @@ export const ALL_PRODUCTS = [
     type: "Amino Acid 80% Powder",
     category: "Biostimulant",
     sizes: "500 g",
-    price: "₹740",
+    price: "On Request",
     rating: 4.82,
     badge: false,
     img: "/product-photos/amigrowth.jpeg",
-    packings: [{ size: "500 gms", price: "₹740" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 5,
@@ -54,15 +54,15 @@ export const ALL_PRODUCTS = [
     type: "Hi Power Bio Organic Liquid",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L",
-    price: "₹180 - ₹1,300",
+    price: "On Request",
     rating: 4.90,
     badge: true,
     img: "/product-photos/shield_zyme_next.jpeg",
     packings: [
-      { size: "100 ml", price: "₹180" },
-      { size: "250 ml", price: "₹380" },
-      { size: "500 ml", price: "₹750" },
-      { size: "1000 ml", price: "₹1,300" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -71,15 +71,15 @@ export const ALL_PRODUCTS = [
     type: "Formulated from SEAWEED Extract",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L",
-    price: "₹225 - ₹1,100",
+    price: "On Request",
     rating: 4.87,
     badge: false,
     img: "/product-photos/seaweed_plus.jpeg",
     packings: [
-      { size: "100 ml", price: "₹225" },
-      { size: "250 ml", price: "₹420" },
-      { size: "500 ml", price: "₹600" },
-      { size: "1000 ml", price: "₹1,100" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -88,15 +88,15 @@ export const ALL_PRODUCTS = [
     type: "Plant Health Promoter – Fulvic, Amino & Seaweed",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L",
-    price: "₹175 - ₹1,070",
+    price: "On Request",
     rating: 4.89,
     badge: false,
     img: "/product-photos/shield_bahar.jpeg",
     packings: [
-      { size: "100 ml", price: "₹175" },
-      { size: "250 ml", price: "₹300" },
-      { size: "500 ml", price: "₹570" },
-      { size: "1000 ml", price: "₹1,070" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -105,14 +105,14 @@ export const ALL_PRODUCTS = [
     type: "Granulated Organic Plant Supplement",
     category: "Biostimulant",
     sizes: "5 kg · 10 kg · 25 kg",
-    price: "₹1,010 - ₹3,540",
+    price: "On Request",
     rating: 4.84,
     badge: true,
     img: "/product-photos/shield_zyme_gr.jpeg",
     packings: [
-      { size: "5 Kgs Bucket", price: "₹1,010" },
-      { size: "10 Kgs Bucket", price: "₹1,820" },
-      { size: "25 Kgs Bag", price: "₹3,540" }
+      { size: "5 Kgs Bucket", price: "On Request" },
+      { size: "10 Kgs Bucket", price: "On Request" },
+      { size: "25 Kgs Bag", price: "On Request" }
     ]
   },
   {
@@ -121,14 +121,14 @@ export const ALL_PRODUCTS = [
     type: "Nano Plant Supplement",
     category: "Biostimulant",
     sizes: "250 ml · 500 ml · 1 L",
-    price: "₹300 - ₹900",
+    price: "On Request",
     rating: 4.86,
     badge: false,
     img: "/product-photos/size_pro_k45.jpeg",
     packings: [
-      { size: "250 ml", price: "₹300" },
-      { size: "500 ml", price: "₹550" },
-      { size: "1000 ml", price: "₹900" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -137,16 +137,16 @@ export const ALL_PRODUCTS = [
     type: "Plant Growth Promoter (Organic Manure Liquid)",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L · 5 L",
-    price: "₹190 - ₹2,750",
+    price: "On Request",
     rating: 4.91,
     badge: true,
     img: "/product-photos/super_power_plus.jpeg",
     packings: [
-      { size: "100 ml", price: "₹190" },
-      { size: "250 ml", price: "₹310" },
-      { size: "500 ml", price: "₹450" },
-      { size: "1000 ml", price: "₹780" },
-      { size: "5 Litre", price: "₹2,750" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Litre", price: "On Request" }
     ]
   },
   {
@@ -155,15 +155,15 @@ export const ALL_PRODUCTS = [
     type: "Neem Oil 10000 PPM",
     category: "Biostimulant",
     sizes: "250 ml · 500 ml · 1 L · 5 L",
-    price: "₹350 - ₹5,500",
+    price: "On Request",
     rating: 4.88,
     badge: false,
     img: "/product-photos/neem_attacker.jpeg",
     packings: [
-      { size: "250 ml", price: "₹350" },
-      { size: "500 ml", price: "₹610" },
-      { size: "1000 ml", price: "₹1,080" },
-      { size: "5 Litre", price: "₹5,500" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Litre", price: "On Request" }
     ]
   },
   {
@@ -172,15 +172,15 @@ export const ALL_PRODUCTS = [
     type: "All-in-One: Thrips / Mites / Virus / Larvae",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L",
-    price: "₹450 - ₹3,910",
+    price: "On Request",
     rating: 4.93,
     badge: true,
     img: "/product-photos/thyrogen_plus.jpeg",
     packings: [
-      { size: "100 ml", price: "₹450" },
-      { size: "250 ml", price: "₹1,000" },
-      { size: "500 ml", price: "₹1,940" },
-      { size: "1000 ml", price: "₹3,910" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
 
@@ -191,15 +191,15 @@ export const ALL_PRODUCTS = [
     type: "Liquid Multi Micronutrient",
     category: "Micronutrient",
     sizes: "500 ml · 1 L · 5 L · 20 L",
-    price: "₹520 - ₹9,000",
+    price: "On Request",
     rating: 4.87,
     badge: true,
     img: "/product-photos/microenergy_plus.jpeg",
     packings: [
-      { size: "500 ml", price: "₹520" },
-      { size: "1000 ml", price: "₹1,100" },
-      { size: "5 Ltr", price: "₹3,000" },
-      { size: "20 Ltr", price: "₹9,000" }
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Ltr", price: "On Request" },
+      { size: "20 Ltr", price: "On Request" }
     ]
   },
   {
@@ -208,13 +208,13 @@ export const ALL_PRODUCTS = [
     type: "Chelated Mixture Micronutrients",
     category: "Micronutrient",
     sizes: "250 g · 500 g",
-    price: "₹410 - ₹675",
+    price: "On Request",
     rating: 4.82,
     badge: false,
     img: "/product-photos/chel_combi.jpeg",
     packings: [
-      { size: "250 gms", price: "₹410" },
-      { size: "500 gms", price: "₹675" }
+      { size: "250 gms", price: "On Request" },
+      { size: "500 gms", price: "On Request" }
     ]
   },
   {
@@ -223,11 +223,11 @@ export const ALL_PRODUCTS = [
     type: "Magnesium Chelated EDTA 6%",
     category: "Micronutrient",
     sizes: "500 g",
-    price: "₹710",
+    price: "On Request",
     rating: 4.76,
     badge: false,
     img: "/product-photos/magnesium_chelated.jpeg",
-    packings: [{ size: "500 gms", price: "₹710" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 16,
@@ -235,11 +235,11 @@ export const ALL_PRODUCTS = [
     type: "ZINC Chelated EDTA 12%",
     category: "Micronutrient",
     sizes: "500 g",
-    price: "₹740",
+    price: "On Request",
     rating: 4.83,
     badge: false,
     img: "/product-photos/zinc_chelated.jpeg",
-    packings: [{ size: "500 gms", price: "₹740" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 17,
@@ -247,11 +247,11 @@ export const ALL_PRODUCTS = [
     type: "Ferrous chelated EDTA 12%",
     category: "Micronutrient",
     sizes: "500 g",
-    price: "₹720",
+    price: "On Request",
     rating: 4.80,
     badge: false,
     img: "/product-photos/ferrous_chelated.jpeg",
-    packings: [{ size: "500 gms", price: "₹720" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 18,
@@ -259,11 +259,11 @@ export const ALL_PRODUCTS = [
     type: "Calcium chelated EDTA 10%",
     category: "Micronutrient",
     sizes: "500 g",
-    price: "₹720",
+    price: "On Request",
     rating: 4.79,
     badge: false,
     img: "/product-photos/calcium_chelated.jpeg",
-    packings: [{ size: "500 gms", price: "₹720" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 19,
@@ -271,13 +271,13 @@ export const ALL_PRODUCTS = [
     type: "Boron 20%",
     category: "Micronutrient",
     sizes: "250 g · 500 g",
-    price: "₹190 - ₹315",
+    price: "On Request",
     rating: 4.85,
     badge: false,
     img: "/product-photos/boroshield_20.jpeg",
     packings: [
-      { size: "250 gms", price: "₹190" },
-      { size: "500 gms", price: "₹315" }
+      { size: "250 gms", price: "On Request" },
+      { size: "500 gms", price: "On Request" }
     ]
   },
   {
@@ -286,11 +286,11 @@ export const ALL_PRODUCTS = [
     type: "EDTA Chelated Calcium Ca-6% + Boron B-6%",
     category: "Micronutrient",
     sizes: "500 g",
-    price: "₹810",
+    price: "On Request",
     rating: 4.81,
     badge: false,
     img: "/product-photos/calcibor.jpeg",
-    packings: [{ size: "500 gms", price: "₹810" }]
+    packings: [{ size: "500 gms", price: "On Request" }]
   },
   {
     id: 21,
@@ -298,11 +298,11 @@ export const ALL_PRODUCTS = [
     type: "Soil Application Micronutrients",
     category: "Micronutrient",
     sizes: "10 kg",
-    price: "₹1,260",
+    price: "On Request",
     rating: 4.74,
     badge: false,
     img: "/product-photos/micro_mix_1.jpeg",
-    packings: [{ size: "10 Kgs Bag", price: "₹1,260" }]
+    packings: [{ size: "10 Kgs Bag", price: "On Request" }]
   },
 
   // C: WATER SOLUBLE FERTILIZERS (WSF) NPK
@@ -312,13 +312,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹220 - ₹4,520",
+    price: "On Request",
     rating: 4.92,
     badge: true,
     img: "/product-photos/wsf_19_19_19.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹220" },
-      { size: "25 Kgs", price: "₹4,520" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -327,13 +327,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹255 - ₹5,355",
+    price: "On Request",
     rating: 4.88,
     badge: false,
     img: "/product-photos/wsf_12_61_00.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹255" },
-      { size: "25 Kgs", price: "₹5,355" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -342,13 +342,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹240 - ₹5,040",
+    price: "On Request",
     rating: 4.86,
     badge: false,
     img: "/product-photos/wsf_13_00_45.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹240" },
-      { size: "25 Kgs", price: "₹5,040" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -357,13 +357,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹200 - ₹4,200",
+    price: "On Request",
     rating: 4.84,
     badge: false,
     img: "/product-photos/wsf_00_00_50.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹200" },
-      { size: "25 Kgs", price: "₹4,200" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -372,13 +372,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹325 - ₹7,120",
+    price: "On Request",
     rating: 4.90,
     badge: true,
     img: "/product-photos/wsf_00_52_34.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹325" },
-      { size: "25 Kgs", price: "₹7,120" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -387,13 +387,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹238 - ₹5,210",
+    price: "On Request",
     rating: 4.83,
     badge: false,
     img: "/product-photos/wsf_13_40_13.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹238" },
-      { size: "25 Kgs", price: "₹5,210" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -402,13 +402,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹170 - ₹3,570",
+    price: "On Request",
     rating: 4.77,
     badge: false,
     img: "/product-photos/wsf_00_00_23.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹170" },
-      { size: "25 Kgs", price: "₹3,570" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -417,13 +417,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹75 - ₹1,575",
+    price: "On Request",
     rating: 4.79,
     badge: false,
     img: "/product-photos/magasul.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹75" },
-      { size: "25 Kgs", price: "₹1,575" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
   {
@@ -432,13 +432,13 @@ export const ALL_PRODUCTS = [
     type: "Water Soluble Fertilizer",
     category: "Water Soluble Fertilizers",
     sizes: "1 kg · 25 kg",
-    price: "₹165 - ₹3,465",
+    price: "On Request",
     rating: 4.81,
     badge: false,
     img: "/product-photos/calcinitro.jpeg",
     packings: [
-      { size: "1 Kg", price: "₹165" },
-      { size: "25 Kgs", price: "₹3,465" }
+      { size: "1 Kg", price: "On Request" },
+      { size: "25 Kgs", price: "On Request" }
     ]
   },
 
@@ -449,16 +449,16 @@ export const ALL_PRODUCTS = [
     type: "Paclobutrazol 23% SC",
     category: "Biostimulant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L · 5 L",
-    price: "₹750 - ₹22,100",
+    price: "On Request",
     rating: 4.90,
     badge: true,
     img: "/product-photos/caltar_plus.jpeg",
     packings: [
-      { size: "100 ml", price: "₹750" },
-      { size: "250 ml", price: "₹1,340" },
-      { size: "500 ml", price: "₹2,550" },
-      { size: "1000 ml", price: "₹4,700" },
-      { size: "5 Ltr", price: "₹22,100" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Ltr", price: "On Request" }
     ]
   },
   {
@@ -467,13 +467,13 @@ export const ALL_PRODUCTS = [
     type: "Glyphosate 41% S.L.",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "1 L · 5 L",
-    price: "₹1,080 - ₹4,850",
+    price: "On Request",
     rating: 4.81,
     badge: true,
     img: "/product-photos/washout_41.jpeg",
     packings: [
-      { size: "1000 ml", price: "₹1,080" },
-      { size: "5 Litre", price: "₹4,850" }
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Litre", price: "On Request" }
     ]
   },
   {
@@ -482,13 +482,13 @@ export const ALL_PRODUCTS = [
     type: "2,4-D Amine Salt 58% S.L.",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "500 ml · 1 L",
-    price: "₹640 - ₹1,210",
+    price: "On Request",
     rating: 4.75,
     badge: false,
     img: "/product-photos/finisher_58.jpeg",
     packings: [
-      { size: "500 ml", price: "₹640" },
-      { size: "1000 ml", price: "₹1,210" }
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -497,13 +497,13 @@ export const ALL_PRODUCTS = [
     type: "Ammonium Salt of Glyphosate 71% SG",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "100 g · 1 kg",
-    price: "₹210 - ₹1,870",
+    price: "On Request",
     rating: 4.78,
     badge: false,
     img: "/product-photos/washout_71.jpeg",
     packings: [
-      { size: "100 Gms", price: "₹210" },
-      { size: "1000 Gms", price: "₹1,870" }
+      { size: "100 Gms", price: "On Request" },
+      { size: "1000 Gms", price: "On Request" }
     ]
   },
   {
@@ -512,15 +512,15 @@ export const ALL_PRODUCTS = [
     type: "Emamectin Benzoate 5% SG",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "100 g · 250 g · 500 g · 1 kg",
-    price: "₹750 - ₹4,500",
+    price: "On Request",
     rating: 4.86,
     badge: true,
     img: "/product-photos/protection_new.jpeg",
     packings: [
-      { size: "100 Gms", price: "₹750" },
-      { size: "250 Gms", price: "₹1,250" },
-      { size: "500 Gms", price: "₹2,300" },
-      { size: "1000 Gms", price: "₹4,500" }
+      { size: "100 Gms", price: "On Request" },
+      { size: "250 Gms", price: "On Request" },
+      { size: "500 Gms", price: "On Request" },
+      { size: "1000 Gms", price: "On Request" }
     ]
   },
   {
@@ -529,15 +529,15 @@ export const ALL_PRODUCTS = [
     type: "Metribuzin 70% W.P.",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "100 g · 250 g · 500 g · 1 kg",
-    price: "₹375 - ₹3,100",
+    price: "On Request",
     rating: 4.76,
     badge: false,
     img: "/product-photos/metrishield.jpeg",
     packings: [
-      { size: "100 Gms", price: "₹375" },
-      { size: "250 Gms", price: "₹850" },
-      { size: "500 Gms", price: "₹1,610" },
-      { size: "1000 Gms", price: "₹3,100" }
+      { size: "100 Gms", price: "On Request" },
+      { size: "250 Gms", price: "On Request" },
+      { size: "500 Gms", price: "On Request" },
+      { size: "1000 Gms", price: "On Request" }
     ]
   },
   {
@@ -546,14 +546,14 @@ export const ALL_PRODUCTS = [
     type: "Nitrobenzene 20% EW – Foliar Growth Booster",
     category: "Biostimulant",
     sizes: "250 ml · 500 ml · 1 L",
-    price: "₹680 - ₹2,410",
+    price: "On Request",
     rating: 4.88,
     badge: false,
     img: "/product-photos/folli_booster.jpeg",
     packings: [
-      { size: "250 ml", price: "₹680" },
-      { size: "500 ml", price: "₹1,250" },
-      { size: "1000 ml", price: "₹2,410" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -562,13 +562,13 @@ export const ALL_PRODUCTS = [
     type: "Chlorantraniliprole 9.3% + Lambda-cyhalothrin 4.6% ZC",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "250 ml · 500 ml",
-    price: "₹1,510 - ₹2,950",
+    price: "On Request",
     rating: 4.89,
     badge: true,
     img: "/product-photos/shield_pro_render.jpeg",
     packings: [
-      { size: "250 ml", price: "₹1,510" },
-      { size: "500 ml", price: "₹2,950" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" }
     ]
   },
   {
@@ -577,13 +577,13 @@ export const ALL_PRODUCTS = [
     type: "Emamectin Benzoate 1.9% EC",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "500 ml · 1 L",
-    price: "₹1,490 - ₹2,900",
+    price: "On Request",
     rating: 4.82,
     badge: false,
     img: "/product-photos/hunter_render.jpeg",
     packings: [
-      { size: "500 ml", price: "₹1,490" },
-      { size: "1000 ml", price: "₹2,900" }
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -592,14 +592,14 @@ export const ALL_PRODUCTS = [
     type: "Thiamethoxam 12.6% + Lambda-cyhalothrin 9.5% ZC",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "250 ml · 500 ml · 1 L",
-    price: "₹850 - ₹2,750",
+    price: "On Request",
     rating: 4.85,
     badge: false,
     img: "/product-photos/citron_render.jpeg",
     packings: [
-      { size: "250 ml", price: "₹850" },
-      { size: "500 ml", price: "₹1,450" },
-      { size: "1000 ml", price: "₹2,750" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -608,14 +608,14 @@ export const ALL_PRODUCTS = [
     type: "Azoxystrobin 11% + Tebuconazole 18.3% SC",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "250 ml · 500 ml · 1 L",
-    price: "₹860 - ₹3,200",
+    price: "On Request",
     rating: 4.87,
     badge: false,
     img: "/product-photos/azocure_render.jpeg",
     packings: [
-      { size: "250 ml", price: "₹860" },
-      { size: "500 ml", price: "₹1,640" },
-      { size: "1000 ml", price: "₹3,200" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
   {
@@ -624,14 +624,14 @@ export const ALL_PRODUCTS = [
     type: "Tricyclazole 18% + Tebuconazole 14.4% SC",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "250 ml · 500 ml · 1 L",
-    price: "₹740 - ₹2,700",
+    price: "On Request",
     rating: 4.80,
     badge: false,
     img: "/product-photos/tebuza_render.jpeg",
     packings: [
-      { size: "250 ml", price: "₹740" },
-      { size: "500 ml", price: "₹1,390" },
-      { size: "1000 ml", price: "₹2,700" }
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" }
     ]
   },
 
@@ -642,16 +642,16 @@ export const ALL_PRODUCTS = [
     type: "Non-Ionic Silicone Adjuvant Sticker/Spreader",
     category: "Adjuvant",
     sizes: "100 ml · 250 ml · 500 ml · 1 L · 5 L",
-    price: "₹180 - ₹4,500",
+    price: "On Request",
     rating: 4.83,
     badge: false,
     img: "/product-photos/douse_saver_new.jpeg",
     packings: [
-      { size: "100 ml", price: "₹180" },
-      { size: "250 ml", price: "₹330" },
-      { size: "500 ml", price: "₹520" },
-      { size: "1000 ml", price: "₹960" },
-      { size: "5 Litre", price: "₹4,500" }
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Litre", price: "On Request" }
     ]
   },
   {
@@ -660,17 +660,17 @@ export const ALL_PRODUCTS = [
     type: "Superior Silicone Base Adjuvant",
     category: "Adjuvant",
     sizes: "50 ml · 100 ml · 250 ml · 500 ml · 1 L · 5 L",
-    price: "₹175 - ₹8,500",
+    price: "On Request",
     rating: 4.91,
     badge: true,
     img: "/product-photos/spreadsil.jpeg",
     packings: [
-      { size: "50 ml", price: "₹175" },
-      { size: "100 ml", price: "₹320" },
-      { size: "250 ml", price: "₹710" },
-      { size: "500 ml", price: "₹1,250" },
-      { size: "1000 ml", price: "₹2,400" },
-      { size: "5 Ltr", price: "₹8,500" }
+      { size: "50 ml", price: "On Request" },
+      { size: "100 ml", price: "On Request" },
+      { size: "250 ml", price: "On Request" },
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Ltr", price: "On Request" }
     ]
   },
 
@@ -681,13 +681,13 @@ export const ALL_PRODUCTS = [
     type: "Sulphur 80% WDG",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "500 g · 3 kg",
-    price: "₹182 - ₹580",
+    price: "On Request",
     rating: 4.78,
     badge: false,
     img: "/product-photos/biosulf_80.jpeg",
     packings: [
-      { size: "500 gms", price: "₹182" },
-      { size: "3 Kgs", price: "₹580" }
+      { size: "500 gms", price: "On Request" },
+      { size: "3 Kgs", price: "On Request" }
     ]
   },
   {
@@ -696,15 +696,15 @@ export const ALL_PRODUCTS = [
     type: "Sulphur Solution 20%",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "500 ml · 1 L · 5 L · 20 L",
-    price: "₹390 - ₹9,750",
+    price: "On Request",
     rating: 4.84,
     badge: false,
     img: "/product-photos/biosulf20_new.jpeg",
     packings: [
-      { size: "500 ml", price: "₹390" },
-      { size: "1000 ml", price: "₹710" },
-      { size: "5 Litre", price: "₹3,250" },
-      { size: "20 Litre", price: "₹9,750" }
+      { size: "500 ml", price: "On Request" },
+      { size: "1000 ml", price: "On Request" },
+      { size: "5 Litre", price: "On Request" },
+      { size: "20 Litre", price: "On Request" }
     ]
   },
 
@@ -771,12 +771,12 @@ export const ALL_PRODUCTS = [
     type: "Nitrobenzene 20% EW – Flower Growth Regulator",
     category: "Herbicide/Fungicide/Insecticide",
     sizes: "1 L",
-    price: "₹950",
+    price: "On Request",
     rating: 4.79,
     badge: false,
     img: "/product-photos/bloom_shield.jpeg",
     packings: [
-      { size: "1 Litre", price: "₹950" }
+      { size: "1 Litre", price: "On Request" }
     ]
   },
   {

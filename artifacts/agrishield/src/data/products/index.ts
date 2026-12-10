@@ -807,6 +807,20 @@ export const ALL_PRODUCTS = [
       { size: "500 ml", price: "On Request" }
     ]
   },
+  {
+    id: 54,
+    name: "AGRISHIELD® GIBRO-SHIELD",
+    type: "Gibberellic Acid 0.001% L – Plant Growth Regulator",
+    category: "Biostimulant",
+    sizes: "1 L",
+    price: "On Request",
+    rating: 4.80,
+    badge: false,
+    img: "/product-photos/gibro_shield.jpeg",
+    packings: [
+      { size: "1 Litre", price: "On Request" }
+    ]
+  },
 ];
 
 export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
@@ -837,6 +851,7 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   "AGRISHIELD CALCIBOR": "A soluble micronutrient blend containing EDTA Chelated Calcium (Ca-6%) and Boron (B-6%). It prevents calcium and boron deficiencies, improves cell wall strength, and enhances fruit set quality.",
   "AGRISHIELD BORON 20%": "A foliar-grade straight micronutrient spray containing Boron 20%. It is essential for sugar translocation, pollen tube growth, cell division, and prevention of hollow heart or cracking disorders.",
   "AGRISHIELD BLOOM SHIELD": "A targeted Nitrobenzene 20% EW growth regulator specifically formulated to prevent flower drop, enhance fruit setting, and improve flowering density in high-value fruit crops.",
+  "AGRISHIELD® GIBRO-SHIELD": "A liquid plant growth regulator containing Gibberellic Acid 0.001% L. It supports cell elongation, flowering, and fruit development for more uniform crop growth.",
 };
 
 export const CATEGORIES = ["All", "Water Soluble Fertilizers", "Biostimulant", "Bio-Fertilizers", "Micronutrient", "Herbicide/Fungicide/Insecticide", "Adjuvant", "Other"];

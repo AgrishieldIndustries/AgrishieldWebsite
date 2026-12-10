@@ -65,7 +65,7 @@ const DEFAULT_CONCERNS: string[] = [
   "Soil Health", "Quality Improvement"
 ];
 
-// Seed metadata for the 53 products to make the cascading filter extremely realistic
+// Seed metadata for catalogue products to make the cascading filter extremely realistic
 const enrichProductMetadata = (p: typeof ALL_PRODUCTS[0]): Product => {
   const name = p.name.toUpperCase();
   
@@ -162,6 +162,13 @@ const enrichProductMetadata = (p: typeof ALL_PRODUCTS[0]): Product => {
     composition = "Silicon-based non-ionic super spreader & activator adjuvant";
   }
 
+  if (name.includes("GIBRO")) {
+    composition = "Gibberellic Acid 0.001% L";
+    method = "Foliar Spray";
+    concerns = ["Faster Growth", "Flowering", "Fruit Setting", "Fruit Size", "Yield Increase"];
+    dosage = "As per crop recommendation";
+  }
+
   return {
     ...p,
     crops,
@@ -220,6 +227,8 @@ export const getConcerns = (): Concern[] => {
 export const getProducts = (): Product[] => {
   initializeDatabase();
   const stored: Product[] = JSON.parse(localStorage.getItem("agrishield_db_products") || "[]");
+  const storedIds = new Set(stored.map(p => p.id));
+  const missing = ALL_PRODUCTS.filter(p => !storedIds.has(p.id)).map(enrichProductMetadata);
   const updated = stored.map(p => {
     const fresh = ALL_PRODUCTS.find(ap => ap.id === p.id);
     if (fresh && fresh.img && fresh.img !== p.img && !p.img.startsWith("data:")) {
@@ -227,7 +236,11 @@ export const getProducts = (): Product[] => {
     }
     return p;
   });
-  return updated;
+  const merged = missing.length > 0 ? [...updated, ...missing] : updated;
+  if (missing.length > 0) {
+    localStorage.setItem("agrishield_db_products", JSON.stringify(merged));
+  }
+  return merged;
 };
 
 // Cascading Filter Logic

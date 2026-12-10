@@ -798,12 +798,13 @@ export const ALL_PRODUCTS = [
     name: "AGRISHIELD FOLLI BOOSTER+",
     type: "Nitrobenzene 20% EW – Amino & Fulvic Acid Compatible",
     category: "Herbicide/Fungicide/Insecticide",
-    sizes: "500 ml",
+    sizes: "250 ml · 500 ml",
     price: "On Request",
     rating: 4.82,
     badge: false,
     img: "/product-photos/folli_booster_plus.jpeg",
     packings: [
+      { size: "250 ml", price: "On Request" },
       { size: "500 ml", price: "On Request" }
     ]
   },

@@ -34,14 +34,14 @@ const VALUES = [
   },
   {
     title: "Speed",
-    desc: "Blazing ahead like fire. Quick and agile, Like fire we constantly strive to work with speed in the way. We observe, think and act.",
+    desc: "Quick and agile in the field and factory. We observe, decide, and act without unnecessary delay.",
     img: "/val-speed.png"
   }
 ];
 
 const INFRASTRUCTURE = [
   {
-    title: "State-of-the-Art Production Facility",
+    title: "50 MT/Day Kuruli Manufacturing Facility",
     content: "Our facility has dedicated processing zones for Organic Biostimulants, Bio Fertilizers, Adjuvants, Micronutrients, Water Soluble Fertilizers, Insecticides, and Pesticides. Equipped with SS & PP-FRP reactors, centrifuges, raw storage tanks, digital pouch & bag sealing systems, automatic powder packing, and batch number coding machinery. The plant features a dedicated DM Water Plant and an Effluent Treatment Plant (ETP) to ensure environmental safety."
   },
   {
@@ -315,7 +315,7 @@ export default function About() {
               <span className="w-2 h-6 bg-primary rounded-full" /> Our Vision
             </h3>
             <p className="text-[14.5px] text-gray-600 leading-relaxed">
-              Our sacred vision is to provide quality agrochemicals for plant protection, to help farmers by finding appropriate solutions for their problems, and to offer optimum use of inputs.
+              Our vision is to supply reliable agrochemicals for plant protection, help farmers solve field problems with the right formulation, and promote balanced input use.
             </p>
           </div>
           <div className="bg-primary/[0.02] border border-primary/10 rounded-3xl p-8 relative overflow-hidden">

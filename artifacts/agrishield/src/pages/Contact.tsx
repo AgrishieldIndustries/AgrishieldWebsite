@@ -45,10 +45,10 @@ export default function Contact() {
     <div className="w-full bg-white pb-24">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 pt-14">
         <h1 className="text-[36px] md:text-[52px] font-bold text-gray-900 leading-[1.1] mb-4 max-w-2xl">
-          Enquiries, dealerships, agronomy — we're a call away.
+          Direct enquiries, dealerships, and technical support.
         </h1>
         <p className="text-[15px] text-gray-500 mb-12 max-w-xl leading-relaxed">
-          Tell us about your crop, your region and what you're trying to solve. Our field officers respond within one working day.
+          Share your crop, industrial requirement, or dealership location. Our Pune team responds within one working day.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">

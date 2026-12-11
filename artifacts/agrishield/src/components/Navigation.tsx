@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Globe, Menu, User, X, ShoppingBag, Award, Home, Play, Leaf, Info, Phone } from "lucide-react";
+import { Menu, X, ShoppingBag, Award, Home, Play, Leaf, Info, Phone } from "lucide-react";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -61,23 +61,13 @@ export default function Navigation() {
           </nav>
 
           <div className="hidden md:flex items-center gap-3">
-            <button
-              className="p-2 rounded-full hover:bg-gray-100 transition-colors text-gray-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              aria-label="Language selector"
-              data-testid="btn-language"
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 bg-primary hover:bg-primary/90 text-white text-[13px] font-bold px-4 py-2 rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              data-testid="btn-nav-enquire"
             >
-              <Globe className="w-[18px] h-[18px]" />
-            </button>
-            <button
-              className="flex items-center gap-2 border border-gray-200 rounded-full px-3 py-2 hover:shadow-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              aria-label="Open account menu"
-              data-testid="btn-account-menu"
-            >
-              <Menu className="w-[14px] h-[14px] text-gray-600" />
-              <div className="w-[30px] h-[30px] rounded-full bg-gray-700 flex items-center justify-center">
-                <User className="w-[15px] h-[15px] text-white" />
-              </div>
-            </button>
+              Enquire Now
+            </Link>
           </div>
 
           <button

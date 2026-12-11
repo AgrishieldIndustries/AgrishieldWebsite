@@ -84,6 +84,7 @@ export default function Footer() {
               {/* Map – always visible */}
               <li className="rounded-xl overflow-hidden border border-gray-200 shadow-sm" style={{ height: 150 }}>
                 <iframe
+                  title="Agrishield Industries Pvt. Ltd. location map"
                   src="https://maps.google.com/maps?q=Agrishield%20Industries%20Pvt%20Ltd%20-%20Agrochemicals%20Manufacturer&t=&z=14&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"

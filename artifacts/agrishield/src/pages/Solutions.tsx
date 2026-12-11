@@ -6,29 +6,29 @@ const SOLUTIONS = [
   {
     title: "Nutrient Management",
     subtitle: "For every crop stage",
-    desc: "Balanced NPK and micronutrient programmes from seedling establishment to fruiting — tailored to your soil profile and crop demand.",
-    img: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&h=500&fit=crop&q=85",
+    desc: "Balanced NPK and micronutrient programmes from seedling establishment to fruiting, tailored to your soil profile and crop demand.",
+    img: "/community-photos/trial_1.jpeg",
     tags: ["Wheat", "Paddy", "Cotton", "Vegetables"],
   },
   {
     title: "Pest & Disease Control",
     subtitle: "Targeted chemistry",
     desc: "Systemic and contact formulations that eliminate threats without harming beneficial organisms or exceeding residue limits on export crops.",
-    img: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&h=500&fit=crop&q=85",
+    img: "/community-photos/trial_4.jpeg",
     tags: ["Grapes", "Pomegranate", "Onion", "Soybean"],
   },
   {
     title: "Biostimulants",
     subtitle: "Unlock soil potential",
-    desc: "Humic, fulvic and seaweed extract-based products that improve root development, nutrient uptake and stress recovery across all soil types.",
-    img: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=800&h=500&fit=crop&q=85",
+    desc: "Humic, fulvic and seaweed extract formulations that improve root development, nutrient uptake and stress recovery across all soil types.",
+    img: "/company-lab.png",
     tags: ["Banana", "Sugarcane", "Turmeric", "Chilli"],
   },
   {
     title: "Soil Health",
     subtitle: "Long-term productivity",
     desc: "Soil conditioners and beneficial microbial inoculants that restore pH balance, improve structure and increase organic carbon over successive seasons.",
-    img: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&h=500&fit=crop&q=85",
+    img: "/factory.png",
     tags: ["All crops", "Drip & flood irrigation"],
   },
 ];
@@ -45,7 +45,7 @@ export default function Solutions() {
             Complete crop-care, from seed to harvest.
           </h1>
           <p className="text-[16px] text-gray-500 leading-relaxed">
-            Our agronomy team designs integrated programmes combining nutrition, protection and biostimulation — so every rupee you invest in inputs delivers maximum yield.
+            Our agronomy team designs integrated programmes combining nutrition, protection, and biostimulation for higher, more consistent yields.
           </p>
         </div>
 

@@ -25,18 +25,18 @@ const STATES = [
 const SOLUTIONS = [
   {
     title: "Nutrient Management",
-    desc: "Balanced NPK programmes for every crop stage — from seedling establishment to fruiting.",
-    img: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700&h=460&fit=crop&q=85",
+    desc: "Balanced NPK programmes for every crop stage, from seedling establishment to fruiting.",
+    img: "/community-photos/trial_1.jpeg",
   },
   {
     title: "Pest & Disease Control",
     desc: "Targeted chemistry that eliminates threats without harming beneficial organisms or residue limits.",
-    img: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=700&h=460&fit=crop&q=85",
+    img: "/community-photos/trial_4.jpeg",
   },
   {
     title: "Biostimulants",
-    desc: "Humic, fulvic and seaweed extract-based products that unlock the natural potential of your soil.",
-    img: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=700&h=460&fit=crop&q=85",
+    desc: "Humic, fulvic and seaweed extract formulations that improve root vigour and nutrient uptake.",
+    img: "/company-lab.png",
   },
 ];
 
@@ -45,7 +45,7 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
   const [liked, setLiked] = useState(false);
 
   return (
-    <Link href="/products">
+    <Link href={`/products?product=${product.id}`}>
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -54,13 +54,13 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
         className="group cursor-pointer"
         data-testid={`card-product-${product.id}`}
       >
-        <div className="relative aspect-square rounded-2xl overflow-hidden mb-3.5 shadow-sm">
+        <div className="relative aspect-square rounded-2xl overflow-hidden mb-3.5 shadow-sm bg-gray-50 flex items-center justify-center p-3">
           <img
             src={product.img}
             alt={product.name}
             loading="eager"
             decoding="async"
-            className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700 ease-out will-change-transform"
+            className="max-h-[90%] max-w-[90%] object-contain group-hover:scale-[1.04] transition-transform duration-700 ease-out will-change-transform rounded"
           />
           {product.badge && (
             <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 text-[11px] font-semibold text-gray-800 shadow-sm">
@@ -117,7 +117,6 @@ export default function Home() {
   const [displayProducts, setDisplayProducts] = useState<Product[]>([]);
   const [searchTitle, setSearchTitle] = useState("Inspiration for your next season");
   const [isSearching, setIsSearching] = useState(false);
-  const [loadingSearch, setLoadingSearch] = useState(false);
 
   // Initialize Database on mount
   useEffect(() => {
@@ -174,29 +173,25 @@ export default function Home() {
 
   // Filter products matching selected cascading options
   const handleSearch = () => {
-    setLoadingSearch(true);
-    setTimeout(() => {
-      const products = getProducts();
-      const filtered = products.filter(p => {
-        const matchCrop = selectedCrop === "All crops" || 
-                          p.crops.includes(selectedCrop) || 
-                          p.crops.includes("All supported crops") || 
-                          p.crops.includes("All");
-                           
-        const matchStage = selectedStage === "All stages" || 
-                            p.stages.includes(selectedStage);
-                            
-        const matchConcern = selectedConcern === "All concerns" || 
-                              p.concerns.includes(selectedConcern);
-                              
-        return matchCrop && matchStage && matchConcern;
-      });
-      
-      setDisplayProducts(filtered);
-      setSearchTitle(filtered.length > 0 ? `Matched Results (${filtered.length})` : "No matching products found");
-      setIsSearching(true);
-      setLoadingSearch(false);
-    }, 550);
+    const products = getProducts();
+    const filtered = products.filter(p => {
+      const matchCrop = selectedCrop === "All crops" ||
+                        p.crops.includes(selectedCrop) ||
+                        p.crops.includes("All supported crops") ||
+                        p.crops.includes("All");
+
+      const matchStage = selectedStage === "All stages" ||
+                          p.stages.includes(selectedStage);
+
+      const matchConcern = selectedConcern === "All concerns" ||
+                            p.concerns.includes(selectedConcern);
+
+      return matchCrop && matchStage && matchConcern;
+    });
+
+    setDisplayProducts(filtered);
+    setSearchTitle(filtered.length > 0 ? `Matched Results (${filtered.length})` : "No matching products found");
+    setIsSearching(true);
   };
 
   const handleReset = () => {
@@ -264,7 +259,7 @@ export default function Home() {
                   transition={{ delay: 0.35, duration: 0.55 }}
                   className="text-[15px] md:text-[16.5px] text-white/90 leading-relaxed max-w-[480px]"
                 >
-                  Discover crop nutrition and protection solutions engineered for healthier growth, better plant health, and a greener future.
+                  Crop nutrition, biostimulants, crop protection, and industrial chemicals manufactured in Pune for Indian farms and industry.
                 </motion.p>
 
                 {/* Hero CTAs */}
@@ -456,12 +451,7 @@ export default function Home() {
             )}
           </div>
 
-          {loadingSearch ? (
-            <div className="py-24 flex flex-col items-center justify-center w-full">
-              <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin mb-4" />
-              <p className="text-gray-500 text-[14.5px] font-medium">Finding matching products...</p>
-            </div>
-          ) : displayProducts.length === 0 ? (
+          {displayProducts.length === 0 ? (
             <div className="py-24 text-center w-full bg-gray-50/50 rounded-2xl border border-gray-100 p-8">
               <p className="text-gray-400 text-[15px] font-medium mb-4">No products match your selected filters.</p>
               <button
@@ -502,8 +492,8 @@ export default function Home() {
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
               {[
-                { value: "15+", label: "Years of experience" },
-                { value: "120+", label: "Products in catalogue" },
+                { value: "24+ Yrs", label: "MD's chemical experience" },
+                { value: "55+", label: "Products in catalogue" },
                 { value: "2,400+", label: "Dealers & retailers" },
                 { value: "180k+", label: "Farmers served" },
               ].map((stat, i) => (
@@ -620,7 +610,7 @@ export default function Home() {
               <div className="max-w-xl">
                 <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-white/60 mb-3">Get in touch</p>
                 <h2 className="text-[28px] md:text-[38px] font-extrabold text-white leading-[1.1] tracking-tight mb-4">
-                  Enquiries, dealerships, agronomy — we're a call away.
+                  Enquiries, dealerships, and agronomy support. We're a call away.
                 </h2>
                 <p className="text-[15px] text-white/65 leading-relaxed">
                   Tell us about your crop, your region and what you're trying to solve. Our field officers respond within one working day.

@@ -127,15 +127,23 @@ export default function Products() {
 
   useEffect(() => {
     initializeDatabase();
-    setProductsList(getProducts());
+    const loaded = getProducts();
+    setProductsList(loaded);
 
-    // Parse category query parameter if present
+    // Parse category and product query parameters if present
     const params = new URLSearchParams(window.location.search);
     const categoryParam = params.get("category");
     if (categoryParam) {
       setActiveCategory(categoryParam);
     } else {
       setActiveCategory("All");
+    }
+
+    const productParam = params.get("product");
+    if (productParam) {
+      const targetId = Number(productParam);
+      const found = loaded.find((p) => p.id === targetId);
+      if (found) setSelectedProduct(found);
     }
 
     // Force page scroll reset to top of viewport
@@ -170,7 +178,7 @@ export default function Products() {
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 pt-10 pb-6">
         <h1 className="text-[28px] md:text-[36px] font-bold text-gray-900 mb-2">Our product catalogue</h1>
         <p className="text-[15px] text-gray-500 max-w-xl">
-          Biostimulants, NPKs, chelated micronutrients, crop protection, and industrial chemicals — engineered for Indian agriculture and industry.
+          Biostimulants, NPKs, chelated micronutrients, crop protection, and industrial chemicals engineered for Indian agriculture and industry.
         </p>
       </div>
 

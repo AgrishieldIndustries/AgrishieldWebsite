@@ -242,9 +242,19 @@ export const getProducts = (): Product[] => {
     if (!fresh) return p;
     const nextImg = fresh.img && fresh.img !== p.img && !p.img.startsWith("data:") ? fresh.img : p.img;
     const packingsChanged = JSON.stringify(p.packings) !== JSON.stringify(fresh.packings);
-    if (nextImg === p.img && p.price === fresh.price && p.sizes === fresh.sizes && !packingsChanged) return p;
+    const metaChanged = p.name !== fresh.name || p.type !== fresh.type || p.category !== fresh.category;
+    if (nextImg === p.img && p.price === fresh.price && p.sizes === fresh.sizes && !packingsChanged && !metaChanged) return p;
     changed = true;
-    return { ...p, img: nextImg, price: fresh.price, sizes: fresh.sizes, packings: fresh.packings };
+    return {
+      ...p,
+      name: fresh.name,
+      type: fresh.type,
+      category: fresh.category,
+      img: nextImg,
+      price: fresh.price,
+      sizes: fresh.sizes,
+      packings: fresh.packings
+    };
   });
   const merged = missing.length > 0 ? [...updated, ...missing] : updated;
   if (missing.length > 0 || changed) {

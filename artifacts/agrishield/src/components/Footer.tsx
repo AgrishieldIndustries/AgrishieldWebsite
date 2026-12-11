@@ -29,7 +29,8 @@ export default function Footer() {
                 { label: "Fertilizers & NPKs", category: "Water Soluble Fertilizers" },
                 { label: "Crop Protection", category: "Herbicide/Fungicide/Insecticide" },
                 { label: "Biostimulants", category: "Biostimulant" },
-                { label: "Micronutrients", category: "Micronutrient" }
+                { label: "Micronutrients", category: "Micronutrient" },
+                { label: "Industrial Chemicals", category: "Industrial Chemicals" }
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={`/products?category=${encodeURIComponent(item.category)}`} className="text-[13px] text-gray-500 hover:text-gray-900 transition-colors">

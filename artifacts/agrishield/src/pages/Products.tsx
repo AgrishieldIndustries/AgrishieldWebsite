@@ -77,6 +77,8 @@ function ProductCard({
         <img
           src={product.img}
           alt={product.name}
+          loading="lazy"
+          decoding="async"
           className="max-h-[90%] max-w-[90%] object-contain group-hover:scale-105 transition-transform duration-500 rounded"
         />
         {product.badge && (
@@ -140,9 +142,25 @@ export default function Products() {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [location]);
 
+  useEffect(() => {
+    if (!selectedProduct) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedProduct(null);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedProduct]);
+
   const filtered = productsList.filter((p) => {
     const matchCat = activeCategory === "All" || p.category === activeCategory;
-    const matchSearch = p.name.toLowerCase().includes(search.toLowerCase()) || p.type.toLowerCase().includes(search.toLowerCase());
+    const q = search.trim().toLowerCase();
+    if (!q) return matchCat;
+    const desc = (PRODUCT_DESCRIPTIONS[p.name] || "").toLowerCase();
+    const matchSearch =
+      p.name.toLowerCase().includes(q) ||
+      p.type.toLowerCase().includes(q) ||
+      p.category.toLowerCase().includes(q) ||
+      desc.includes(q);
     return matchCat && matchSearch;
   });
 
@@ -152,7 +170,7 @@ export default function Products() {
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 pt-10 pb-6">
         <h1 className="text-[28px] md:text-[36px] font-bold text-gray-900 mb-2">Our product catalogue</h1>
         <p className="text-[15px] text-gray-500 max-w-xl">
-          Biostimulants, NPKs, chelated micronutrients, herbicides and plant protection — engineered for every Indian crop.
+          Biostimulants, NPKs, chelated micronutrients, crop protection, and industrial chemicals — engineered for Indian agriculture and industry.
         </p>
       </div>
 
@@ -171,7 +189,7 @@ export default function Products() {
             />
           </div>
 
-          <div className="flex items-center gap-2 overflow-x-auto pb-0 hide-scrollbar">
+          <div className="flex items-center gap-2 overflow-x-auto pb-4 hide-scrollbar">
             {CATEGORIES.map((cat) => (
               <button
                 key={cat}

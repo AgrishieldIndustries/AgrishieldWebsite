@@ -822,6 +822,23 @@ export const ALL_PRODUCTS = [
       { size: "1 Litre", price: "On Request" }
     ]
   },
+
+  // I: Industrial Chemicals
+  {
+    id: 55,
+    name: "AGRISHIELD ADS 65 (VANISH-PRESS)",
+    type: "Evaporative Stamping & High-Speed Pressing Oil",
+    category: "Industrial Chemicals",
+    sizes: "50 L · 200 L",
+    price: "On Request",
+    rating: 4.90,
+    badge: false,
+    img: "/product-chemical.png",
+    packings: [
+      { size: "50 Ltr Carboy / Drum", price: "On Request" },
+      { size: "200 Ltr Drum", price: "On Request" }
+    ]
+  },
 ];
 
 export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
@@ -853,6 +870,7 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   "AGRISHIELD BORON 20%": "A foliar-grade straight micronutrient spray containing Boron 20%. It is essential for sugar translocation, pollen tube growth, cell division, and prevention of hollow heart or cracking disorders.",
   "AGRISHIELD BLOOM SHIELD": "A targeted Nitrobenzene 20% EW growth regulator specifically formulated to prevent flower drop, enhance fruit setting, and improve flowering density in high-value fruit crops.",
   "AGRISHIELD® GIBRO-SHIELD": "A liquid plant growth regulator containing Gibberellic Acid 0.001% L. It supports cell elongation, flowering, and fruit development for more uniform crop growth.",
+  "AGRISHIELD ADS 65 (VANISH-PRESS)": "Product Overview:-\nEvaporative Stamping & High-Speed Pressing Oil. It is a high-performance evaporative stamping and pressing fluid formulated from a precision blend of refined mineral oil and volatile petroleum solvent. Engineered for high-speed progressive presses, it delivers fast wetting and reliable thin-film boundary lubrication during the press stroke before evaporating cleanly—eliminating or minimizing post-press solvent washing.\n\nEffective Sheet Compatibility:-\n• Aluminum Fins (HVAC & Heat Exchangers): Ultra-low viscosity and non-staining chemistry prevent foil tearing, burr formation, and surface oxidation while flashing off cleanly before brazing or assembly.\n• CRCA Steel (Cold Rolled Close Annealed): Provides strong thin-film boundary protection against die pickup and galling during high-SPM blanking, punching, and light forming—leaving clean parts ready for welding or powder coating.\n• Copper & Copper Alloys: Sulfur- and chlorine-free formulation protects soft, conductive copper strips from discoloration, tarnishing, and die scoring.\n\nKey Features & Benefits:-\n• Ultra-Low Viscosity & Fast Wetting: Spreads uniformly across fast-moving strips via roller coaters, airless sprays, mist applicators, or drip feeds.\n• Clean, Controlled Evaporation: Dries rapidly at ambient shop temperatures with minimal residue, reducing downstream degreasing time and chemical costs.\n• Thin-Film Boundary Lubrication: Refined mineral oil base with anti-wear lubricity additives protects punches and dies under contact pressure.\n• Rapid Heat Dissipation: Light hydrocarbon carrier draws frictional heat away from tooling during continuous high-speed stamping runs.\n\nRecommended Operations:-\n• High-speed fin pressing and collar forming (aluminum and copper)\n• Progressive die punching, piercing, and blanking (CRCA steel, aluminum, and copper)\n• Light bending and shallow forming of thin-gauge strips\n\nHandling & Storage:-\n• Contains volatile petroleum solvents; operate in well-ventilated press areas away from open flames, welding sparks, or heat sources.\n• Keep containers tightly sealed in a cool, dry area when not in use to prevent solvent loss.",
 };
 
-export const CATEGORIES = ["All", "Water Soluble Fertilizers", "Biostimulant", "Bio-Fertilizers", "Micronutrient", "Herbicide/Fungicide/Insecticide", "Adjuvant", "Other"];
+export const CATEGORIES = ["All", "Water Soluble Fertilizers", "Biostimulant", "Bio-Fertilizers", "Micronutrient", "Herbicide/Fungicide/Insecticide", "Adjuvant", "Industrial Chemicals", "Other"];

@@ -18,7 +18,7 @@ function ProductDescription({ text }: { text: string }) {
   return (
     <div className="space-y-3">
       {lines.map((line, index) => {
-        if (/^key features/i.test(line)) {
+        if (/^(key features|product overview|effective sheet compatibility|recommended operations|handling & storage)/i.test(line) || line.endsWith(":-")) {
           return (
             <p key={index} className="text-[11.5px] font-bold uppercase tracking-wider text-gray-400 pt-0.5">
               {line.replace(/[:-]+$/, "")}
@@ -28,15 +28,19 @@ function ProductDescription({ text }: { text: string }) {
 
         if (line.startsWith("•")) {
           const content = line.replace(/^•\s*/, "");
-          const splitAt = content.indexOf(". ");
-          const title = splitAt > 0 && splitAt < 48 ? content.slice(0, splitAt) : "";
+          const colonIdx = content.indexOf(": ");
+          const dotIdx = content.indexOf(". ");
+          const useColon = colonIdx > 0 && colonIdx < 55 && (dotIdx === -1 || colonIdx < dotIdx);
+          const splitAt = useColon ? colonIdx : (dotIdx > 0 && dotIdx < 48 ? dotIdx : -1);
+          const sep = useColon ? ": " : ". ";
+          const title = splitAt > 0 ? content.slice(0, splitAt) : "";
           const body = title ? content.slice(splitAt + 2) : content;
 
           return (
             <div key={index} className="flex gap-2.5">
               <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
               <p>
-                {title && <span className="font-semibold text-gray-800">{title}. </span>}
+                {title && <span className="font-semibold text-gray-800">{title}{sep}</span>}
                 {body}
               </p>
             </div>

@@ -160,6 +160,13 @@ const enrichProductMetadata = (p: typeof ALL_PRODUCTS[0]): Product => {
     dosage = "0.25 - 0.50 ml per Litre of water";
     method = "Foliar Spray Adjuvant / Mixing Sticker";
     composition = "Silicon-based non-ionic super spreader & activator adjuvant";
+  } else if (p.category === "Industrial Chemicals") {
+    crops = [];
+    stages = [];
+    concerns = [];
+    dosage = "";
+    method = "";
+    composition = "";
   }
 
   if (name.includes("GIBRO")) {

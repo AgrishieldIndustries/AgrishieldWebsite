@@ -164,8 +164,8 @@ export default function About() {
           <div className="lg:col-span-7">
             {/* Red Line + About Us Label */}
             <div className="flex items-center gap-4 mb-5">
-              <div className="w-16 h-[3px] bg-[#b91c1c] shrink-0" />
-              <span className="text-[20px] font-bold text-[#b91c1c] uppercase tracking-wider">
+              <div className="w-16 h-[3px] bg-primary shrink-0" />
+              <span className="text-[20px] font-bold text-primary uppercase tracking-wider">
                 About Us
               </span>
             </div>
@@ -176,7 +176,7 @@ export default function About() {
             </h1>
 
             {/* Subtitle */}
-            <div className="text-[18px] md:text-[22px] font-bold text-[#1a3a6e] mb-8">
+            <div className="text-[18px] md:text-[22px] font-bold text-primary mb-8">
               Agrochemicals Manufacturer in Pune
             </div>
 
@@ -334,8 +334,8 @@ export default function About() {
         {/* ── OUR CORE VALUES ─────────────────────────────────── */}
         <div className="mb-24">
           <div className="flex items-center gap-4 mb-16 justify-start">
-            <div className="w-16 h-[3px] bg-[#b91c1c] shrink-0" />
-            <span className="text-[20px] font-bold text-[#b91c1c] uppercase tracking-wider">
+            <div className="w-16 h-[3px] bg-primary shrink-0" />
+            <span className="text-[20px] font-bold text-primary uppercase tracking-wider">
               Our Values
             </span>
           </div>
@@ -428,9 +428,9 @@ export default function About() {
         </div>
 
         {/* ── DIRECTORS & LEADERSHIP SECTION ─────────────────── */}
-        <div className="bg-[#f4f6f9] rounded-[40px] p-8 md:p-14 mb-24">
+        <div className="bg-[#f5f5f5] rounded-[40px] p-8 md:p-14 mb-24">
           <div className="mb-14 text-center md:text-left">
-            <span className="text-[12px] font-bold text-[#b91c1c] tracking-widest uppercase mb-3 block">
+            <span className="text-[12px] font-bold text-primary tracking-widest uppercase mb-3 block">
               Leadership
             </span>
             <h2 className="text-[32px] md:text-[40px] font-extrabold text-gray-900 leading-tight">
@@ -446,10 +446,10 @@ export default function About() {
                   " I believe and salute Farmer’s strength &amp; patience to walk in all up and down weather conditions, Our country’s growth depends on the growth of our farmers. They are the backbone of our economy. I extend my heartfelt thanks to our country’s Annadatas, the farmers who stay close to nature and work extensively to bring out the gems from Mother Earth to feed our growing population. We are running our organization AGRISHIELD® Brand of Agrishield Industries Pvt. Ltd. on the slogan “CONSERVE THE NATURE, SERVE THE FUTURE”. We believe in educating and sharing new technology through our advanced crop protection solutions and services to ensure National Food Security, and to support today’s farmers to become the agricultural leaders of tomorrow. AGRISHIELD® organization is bound to manufacture and sell quality products at reasonable cost in future. "
                 </p>
                 <div>
-                  <h3 className="text-[20px] md:text-[22px] font-extrabold text-[#1a3a6e] leading-tight mb-1">
+                  <h3 className="text-[20px] md:text-[22px] font-extrabold text-gray-900 leading-tight mb-1">
                     Dr. Shantishwar Patil
                   </h3>
-                  <p className="text-[13px] font-bold text-gray-500 uppercase tracking-wide">
+                  <p className="text-[13px] font-bold text-primary uppercase tracking-wide">
                     Managing Director
                   </p>
                 </div>
@@ -457,8 +457,8 @@ export default function About() {
 
               <div className="lg:col-span-5 flex justify-center">
                 <div className="relative w-full max-w-[380px] aspect-[4/3] mr-4 mb-4">
-                  {/* Red backdrop offset */}
-                  <div className="absolute inset-0 bg-[#b91c1c] rounded-2xl translate-x-3 translate-y-3" />
+                  {/* Brand green backdrop offset */}
+                  <div className="absolute inset-0 bg-primary rounded-2xl translate-x-3 translate-y-3" />
                   {/* Image card */}
                   <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-lg border border-gray-150 bg-white">
                     <img
@@ -479,10 +479,10 @@ export default function About() {
                   " I always bind to maintain the neat and clean environment of company, To support the Positive thinking and hard work employees. Also continuously maintaining the professional and family culture in the organisation that is “Not I, Say We” from top to bottom of employees. "
                 </p>
                 <div>
-                  <h3 className="text-[20px] md:text-[22px] font-extrabold text-[#1a3a6e] leading-tight mb-1">
+                  <h3 className="text-[20px] md:text-[22px] font-extrabold text-gray-900 leading-tight mb-1">
                     Mrs. Pratibha Patil
                   </h3>
-                  <p className="text-[13px] font-bold text-gray-500 uppercase tracking-wide">
+                  <p className="text-[13px] font-bold text-primary uppercase tracking-wide">
                     HRD Director
                   </p>
                 </div>
@@ -490,8 +490,8 @@ export default function About() {
 
               <div className="lg:col-span-5 lg:order-1 flex justify-center">
                 <div className="relative w-full max-w-[380px] aspect-[3/4] mr-4 mb-4">
-                  {/* Red backdrop offset */}
-                  <div className="absolute inset-0 bg-[#b91c1c] rounded-2xl translate-x-3 translate-y-3" />
+                  {/* Brand green backdrop offset */}
+                  <div className="absolute inset-0 bg-primary rounded-2xl translate-x-3 translate-y-3" />
                   {/* Image card */}
                   <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-lg border border-gray-150 bg-white">
                     <img

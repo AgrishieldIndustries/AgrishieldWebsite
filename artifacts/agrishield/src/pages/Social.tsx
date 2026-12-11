@@ -244,42 +244,42 @@ const REELS = [
     code: "DXCSYW6DEFi",
     thumb: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&h=700&fit=crop&q=80",
     likes: "4.2K",
-    caption: "Grape vineyard nutrition update 🍇",
+    caption: "Grape vineyard nutrition update",
   },
   {
     id: "r2",
     code: "C8kL0SftS7t",
     thumb: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=400&h=560&fit=crop&q=80",
     likes: "8.1K",
-    caption: "Pomegranate size boost check-in 🔴",
+    caption: "Pomegranate size boost check-in",
   },
   {
     id: "r3",
     code: "DS7pLYoDOz9",
     thumb: "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?w=400&h=640&fit=crop&q=80",
     likes: "6.7K",
-    caption: "Sugarcane field growth success 🌱",
+    caption: "Sugarcane field growth results",
   },
   {
     id: "r4",
     code: "DT5f9CLj1M6",
     thumb: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&h=520&fit=crop&q=80",
     likes: "3.9K",
-    caption: "HumiGrowth root enhancement results 🌾",
+    caption: "HumiGrowth root enhancement results",
   },
   {
     id: "r5",
     code: "DFnjnTLNgOb",
     thumb: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=400&h=680&fit=crop&q=80",
     likes: "5.3K",
-    caption: "Balanced WSF NPK foliar spray guide 💦",
+    caption: "Balanced WSF NPK foliar spray guide",
   },
   {
     id: "r6",
     code: "C8kIui-v3xg",
     thumb: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=400&h=600&fit=crop&q=80",
     likes: "11.2K",
-    caption: "Field tour with our farming community 🚜",
+    caption: "Field tour with our farming community",
   },
 ];
 
@@ -301,21 +301,21 @@ const PRODUCTS = [
   {
     name: "WSF 13:40:13",
     tag: "High Phosphorus",
-    accent: "#6B21A8",
+    accent: "#1f7a3a",
     desc: "Ideal for flowering & fruit set",
     img: "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?w=500&h=500&fit=crop&q=80",
   },
   {
     name: "WSF 19:19:19",
     tag: "Balanced NPK",
-    accent: "#15803D",
+    accent: "#0d4a24",
     desc: "All-stage crop nutrition",
     img: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&h=500&fit=crop&q=80",
   },
   {
     name: "WSF 12:61:00",
     tag: "Mono Ammonium",
-    accent: "#B45309",
+    accent: "#b91c1c",
     desc: "Precision phosphorus loading",
     img: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=500&h=500&fit=crop&q=80",
   },
@@ -352,10 +352,10 @@ const TESTIMONIALS = [
 ];
 
 const STATS = [
-  { icon: Youtube, label: "YouTube Subscribers", value: 48000, suffix: "+", color: "#E53935" },
-  { icon: Eye, label: "Monthly Reel Views", value: 2400000, suffix: "+", color: "#6B21A8" },
-  { icon: Users, label: "Farmer Community", value: 180000, suffix: "+", color: "#15803D" },
-  { icon: TrendingUp, label: "Dealer Network", value: 1200, suffix: "+", color: "#B45309" },
+  { icon: Youtube, label: "YouTube Subscribers", value: 48000, suffix: "+", color: "#b91c1c" },
+  { icon: Eye, label: "Monthly Reel Views", value: 2400000, suffix: "+", color: "#0d4a24" },
+  { icon: Users, label: "Farmer Community", value: 180000, suffix: "+", color: "#1f7a3a" },
+  { icon: TrendingUp, label: "Dealer Network", value: 1200, suffix: "+", color: "#1f7a3a" },
 ];
 
 /* ─── ANIMATED COUNTER ───────────────────────────────────────── */
@@ -878,7 +878,7 @@ export default function Social() {
                 >
                   <div className="flex items-center gap-1 mb-4">
                     {Array.from({ length: t.rating }).map((_, j) => (
-                      <Star key={j} className="w-4 h-4 fill-[#0B5D3B] text-[#0B5D3B]" />
+                      <Star key={j} className="w-4 h-4 fill-primary text-primary" />
                     ))}
                   </div>
                   <blockquote className="text-[15px] text-gray-700 leading-relaxed italic mb-3">
@@ -911,7 +911,7 @@ export default function Social() {
             alt="Farmland"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-[#0B5D3B]/90" />
+          <div className="absolute inset-0 bg-[#0d4a24]/90" />
         </div>
         <motion.div
           initial="hidden"

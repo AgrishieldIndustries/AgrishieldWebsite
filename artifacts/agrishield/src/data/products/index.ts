@@ -833,7 +833,7 @@ export const ALL_PRODUCTS = [
     price: "On Request",
     rating: 4.90,
     badge: false,
-    img: "/product-chemical.png",
+    img: "/product-photos/ads_65.jpeg",
     packings: [
       { size: "50 Ltr Carboy / Drum", price: "On Request" },
       { size: "200 Ltr Drum", price: "On Request" }

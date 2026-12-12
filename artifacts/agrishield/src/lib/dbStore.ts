@@ -43,32 +43,32 @@ const toId = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 // Default initial crops
 const DEFAULT_CROPS: string[] = [
-  "Tomato", "Grapes", "Cotton", "Soybean", "Sugarcane", 
-  "Wheat", "Banana", "Pomegranate", "Onion", "Chilli", 
+  "Tomato", "Grapes", "Cotton", "Soybean", "Sugarcane",
+  "Wheat", "Banana", "Pomegranate", "Onion", "Chilli",
   "Maize", "Rice"
 ];
 
 // Default initial stages
 const DEFAULT_STAGES: string[] = [
-  "Seed Treatment", "Germination", "Vegetative Growth", 
-  "Branch Development", "Flowering", "Fruit Setting", 
+  "Seed Treatment", "Germination", "Vegetative Growth",
+  "Branch Development", "Flowering", "Fruit Setting",
   "Fruit Development", "Ripening", "Harvest", "Post Harvest"
 ];
 
 // Default initial concerns
 const DEFAULT_CONCERNS: string[] = [
-  "Faster Growth", "Root Development", "Flowering", "Fruit Setting", 
-  "Fruit Size", "Colour Development", "Sugar Content", "Yield Increase", 
-  "Micronutrient Deficiency", "Nitrogen Deficiency", "Zinc Deficiency", 
-  "Calcium Deficiency", "Yellow Leaves", "Leaf Curl", "Pest Control", 
-  "Disease Control", "Stress Recovery", "Drought Stress", "Water Retention", 
+  "Faster Growth", "Root Development", "Flowering", "Fruit Setting",
+  "Fruit Size", "Colour Development", "Sugar Content", "Yield Increase",
+  "Micronutrient Deficiency", "Nitrogen Deficiency", "Zinc Deficiency",
+  "Calcium Deficiency", "Yellow Leaves", "Leaf Curl", "Pest Control",
+  "Disease Control", "Stress Recovery", "Drought Stress", "Water Retention",
   "Soil Health", "Quality Improvement"
 ];
 
 // Seed metadata for catalogue products to make the cascading filter extremely realistic
 const enrichProductMetadata = (p: typeof ALL_PRODUCTS[0]): Product => {
   const name = p.name.toUpperCase();
-  
+
   let crops: string[] = ["All supported crops"];
   let stages: string[] = ["Vegetative Growth", "Flowering"];
   let concerns: string[] = ["Yield Increase", "Quality Improvement"];
@@ -231,12 +231,16 @@ export const getConcerns = (): Concern[] => {
   return JSON.parse(localStorage.getItem("agrishield_concerns") || "[]");
 };
 
+const REMOVED_PRODUCT_IDS = new Set([43, 51, 52]);
+
 export const getProducts = (): Product[] => {
   initializeDatabase();
-  const stored: Product[] = JSON.parse(localStorage.getItem("agrishield_db_products") || "[]");
+  const rawStored: Product[] = JSON.parse(localStorage.getItem("agrishield_db_products") || "[]");
+  const stored = rawStored.filter(p => !REMOVED_PRODUCT_IDS.has(p.id));
+  const removedAny = stored.length !== rawStored.length;
   const storedIds = new Set(stored.map(p => p.id));
   const missing = ALL_PRODUCTS.filter(p => !storedIds.has(p.id)).map(enrichProductMetadata);
-  let changed = false;
+  let changed = removedAny;
   const updated = stored.map(p => {
     const fresh = ALL_PRODUCTS.find(ap => ap.id === p.id);
     if (!fresh) return p;
@@ -276,7 +280,7 @@ export const getStagesForCrop = (cropName: string): GrowthStage[] => {
       p.stages.forEach(s => applicableStages.add(s));
     }
   });
-  
+
   const allStages = getStages();
   return allStages.filter(s => applicableStages.has(s.name));
 };
@@ -289,7 +293,7 @@ export const getConcernsForCropAndStage = (cropName: string, stageName: string):
   products.forEach(p => {
     const supportsCrop = !cropName || cropName === "All supported crops" || p.crops.includes(cropName) || p.crops.includes("All supported crops") || p.crops.includes("All");
     const supportsStage = !stageName || stageName === "All" || p.stages.includes(stageName);
-    
+
     if (supportsCrop && supportsStage) {
       p.concerns.forEach(c => applicableConcerns.add(c));
     }

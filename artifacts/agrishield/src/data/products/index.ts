@@ -637,24 +637,6 @@ export const ALL_PRODUCTS = [
 
   // E: Silicone Adjuvant
   {
-    id: 43,
-    name: "AGRISHIELD® DOUSE SAVER",
-    type: "Non-Ionic Silicone Adjuvant Sticker/Spreader",
-    category: "Adjuvant",
-    sizes: "100 ml · 250 ml · 500 ml · 1 L · 5 L",
-    price: "On Request",
-    rating: 4.83,
-    badge: false,
-    img: "/product-photos/douse_saver_new.jpeg",
-    packings: [
-      { size: "100 ml", price: "On Request" },
-      { size: "250 ml", price: "On Request" },
-      { size: "500 ml", price: "On Request" },
-      { size: "1000 ml", price: "On Request" },
-      { size: "5 Litre", price: "On Request" }
-    ]
-  },
-  {
     id: 44,
     name: "AGRISHIELD® SPREADSIL",
     type: "Superior Silicone Base Adjuvant",
@@ -766,34 +748,6 @@ export const ALL_PRODUCTS = [
 
   // H: New Products
   {
-    id: 51,
-    name: "AGRISHIELD BLOOM SHIELD",
-    type: "Nitrobenzene 20% EW – Flower Growth Regulator",
-    category: "Herbicide/Fungicide/Insecticide",
-    sizes: "1 L",
-    price: "On Request",
-    rating: 4.79,
-    badge: false,
-    img: "/product-photos/bloom_shield.jpeg",
-    packings: [
-      { size: "1 Litre", price: "On Request" }
-    ]
-  },
-  {
-    id: 52,
-    name: "AGRISHIELD BORON 20%",
-    type: "Boron (B-20%) Foliar Spray",
-    category: "Micronutrient",
-    sizes: "500 g",
-    price: "On Request",
-    rating: 4.80,
-    badge: false,
-    img: "/product-photos/boron_20.jpeg",
-    packings: [
-      { size: "500 gms", price: "On Request" }
-    ]
-  },
-  {
     id: 53,
     name: "AGRISHIELD FOLLI BOOSTER+",
     type: "Nitrobenzene 20% EW – Amino & Fulvic Acid Compatible",
@@ -860,15 +814,12 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   "AGRISHIELD METRISHIELD": "A selective herbicide containing Metribuzin 70% WP. It controls annual grasses and numerous broadleaf weeds in crops like sugarcane, potato, tomato, and wheat.",
   "AGRISHIELD® FOLLI BOOSTER": "A premium plant growth regulator and foliar booster (Nitrobenzene 20% EW). It is fully compatible with amino and fulvic acids, promoting profuse flowering and robust fruit development.",
   "AGRISHIELD FOLLI BOOSTER+": "An enhanced plant growth regulator and foliar booster (Nitrobenzene 20% EW) with improved amino and fulvic acid compatibility. Promotes profuse flowering, improves fruit set, and boosts overall yield.",
-  "AGRISHIELD® DOUSE SAVER": "A cost-effective, pH-balanced silicone adjuvant that acts as a superior sticker, spreader, wetter, and penetrator. It improves the efficiency of foliar sprays at a dosage of 0.5–1.0 ml per litre.",
   "AGRISHIELD® SPREADSIL": "A highly concentrated, premium silicone-based adjuvant that acts as a superior spreader, sticker, wetting agent, and penetrator. It ensures uniform chemical coverage at a low dosage of 0.25–0.50 ml per litre.\n\nKey Features & Benefits:-\n• Triple-Action Formula. Combines spreading, sticking, and penetrating properties to ensure spray droplets cover leaf surfaces evenly rather than beading up and rolling off.\n• Built-In pH Balance. Maintains a stable spray solution pH between 6.5 and 7.0, eliminating the need to add lemon juice or external acidifying agents to adjust water pH.\n• Low Concentration Requirement. Effective at very low doses, reducing chemical wastage and improving overall spray efficiency.\n• Broad Compatibility. Can be tank-mixed with a wide range of agrochemicals, including insecticides, fungicides, herbicides, and foliar fertilizers.\n• Improved Crop Protection. Enhances absorption into plant tissues for better control against common pests and fungal diseases like powdery mildew, downy mildew, and black spot across crops such as tomato, cotton, paddy, and wheat.",
   "AGRISHIELD PS BACTOISHIELD": "A liquid biofertilizer containing Phosphate Solubilizing Bacteria (PSB). It converts insoluble phosphorus in the soil into bio-available forms for plant roots, improving soil health and crop growth.",
   "AGRISHIELD K-MOBISHIELD": "A liquid biofertilizer containing Potash Mobilizing Bacteria (KMB). It mobilizes locked potassium in the soil, making it easily accessible near plant roots as an eco-friendly alternative to chemical potash.",
   "AGRISHIELD AZOTOSHIELD": "A liquid biofertilizer containing Azospirillum (Nitrogen Fixing Bacteria). It converts atmospheric nitrogen into ammonia near the roots, featuring a high CFU of 5 × 10⁸ cells/ml for superior efficacy.",
   "AGRISHIELD SHIELDZYME+GR": "A granular organic bio-fertilizer enriched with essential enzyme complexes. It stimulates soil microbial activity, improves root branching, and enhances crop nutrient assimilation.",
   "AGRISHIELD CALCIBOR": "A soluble micronutrient blend containing EDTA Chelated Calcium (Ca-6%) and Boron (B-6%). It prevents calcium and boron deficiencies, improves cell wall strength, and enhances fruit set quality.",
-  "AGRISHIELD BORON 20%": "A foliar-grade straight micronutrient spray containing Boron 20%. It is essential for sugar translocation, pollen tube growth, cell division, and prevention of hollow heart or cracking disorders.",
-  "AGRISHIELD BLOOM SHIELD": "A targeted Nitrobenzene 20% EW growth regulator specifically formulated to prevent flower drop, enhance fruit setting, and improve flowering density in high-value fruit crops.",
   "AGRISHIELD® GIBRO-SHIELD": "A liquid plant growth regulator containing Gibberellic Acid 0.001% L. It supports cell elongation, flowering, and fruit development for more uniform crop growth.",
   "AGRISHIELD ADS 65 (VANISH-PRESS)": "Product Overview:-\nEvaporative Stamping & High-Speed Pressing Oil. It is a high-performance evaporative stamping and pressing fluid formulated from a precision blend of refined mineral oil and volatile petroleum solvent. Engineered for high-speed progressive presses, it delivers fast wetting and reliable thin-film boundary lubrication during the press stroke before evaporating cleanly—eliminating or minimizing post-press solvent washing.\n\nEffective Sheet Compatibility:-\n• Aluminum Fins (HVAC & Heat Exchangers): Ultra-low viscosity and non-staining chemistry prevent foil tearing, burr formation, and surface oxidation while flashing off cleanly before brazing or assembly.\n• CRCA Steel (Cold Rolled Close Annealed): Provides strong thin-film boundary protection against die pickup and galling during high-SPM blanking, punching, and light forming—leaving clean parts ready for welding or powder coating.\n• Copper & Copper Alloys: Sulfur- and chlorine-free formulation protects soft, conductive copper strips from discoloration, tarnishing, and die scoring.\n\nKey Features & Benefits:-\n• Ultra-Low Viscosity & Fast Wetting: Spreads uniformly across fast-moving strips via roller coaters, airless sprays, mist applicators, or drip feeds.\n• Clean, Controlled Evaporation: Dries rapidly at ambient shop temperatures with minimal residue, reducing downstream degreasing time and chemical costs.\n• Thin-Film Boundary Lubrication: Refined mineral oil base with anti-wear lubricity additives protects punches and dies under contact pressure.\n• Rapid Heat Dissipation: Light hydrocarbon carrier draws frictional heat away from tooling during continuous high-speed stamping runs.\n\nRecommended Operations:-\n• High-speed fin pressing and collar forming (aluminum and copper)\n• Progressive die punching, piercing, and blanking (CRCA steel, aluminum, and copper)\n• Light bending and shallow forming of thin-gauge strips\n\nHandling & Storage:-\n• Contains volatile petroleum solvents; operate in well-ventilated press areas away from open flames, welding sparks, or heat sources.\n• Keep containers tightly sealed in a cool, dry area when not in use to prevent solvent loss.",
 };

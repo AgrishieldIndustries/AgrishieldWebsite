@@ -28,7 +28,7 @@ const SOLUTIONS = [
     title: "Soil Health",
     subtitle: "Long-term productivity",
     desc: "Soil conditioners and beneficial microbial inoculants that restore pH balance, improve structure and increase organic carbon over successive seasons.",
-    img: "/factory.png",
+    img: "/company-building.png",
     tags: ["All crops", "Drip & flood irrigation"],
   },
 ];
